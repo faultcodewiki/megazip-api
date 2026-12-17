@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "megazip-api"
+version = "0.1.0"
+description = "Official Python client for MegaZip OEM Auto, Motorcycle & Marine Parts Price & Stock Scraper API."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Industrial Data Labs", email = "contact@faultcodewiki.com"}
+]
+requires-python = ">=3.8"
+dependencies = [
+    "apify-client>=1.6.0",
+]
+keywords = ["megazip", "oem-parts", "auto-parts", "motorcycle-parts", "marine-parts", "scraper", "apify", "api"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/faultcodewiki/megazip-api"
+Repository = "https://github.com/faultcodewiki/megazip-api"
+"Apify Actor" = "https://apify.com/faultcodewiki/megazip-scraper"
